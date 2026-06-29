@@ -1,0 +1,14 @@
+{
+  "name": "claude-code-brief",
+  "description": "Smart project briefing for Claude Code. Run /briefme and never re-explain your project again.",
+  "author": "Njengah",
+  "homepage": "https://github.com/Njengah/claude-code-brief",
+  "plugins": [
+    {
+      "name": "claude-code-brief",
+      "description": "Run /briefme to get a smart briefing of your project at the start of every session.",
+      "source": "github:Njengah/claude-code-brief",
+      "path": ".claude/skills/claude-code-brief"
+    }
+  ]
+}
