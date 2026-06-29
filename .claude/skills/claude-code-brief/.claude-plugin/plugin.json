@@ -1,0 +1,20 @@
+{
+  "name": "claude-code-brief",
+  "version": "1.0.0",
+  "description": "Adds a /briefme command that gives developers a smart briefing at the start of every session so they never have to re-explain their project.",
+  "author": {
+    "name": "njengah",
+    "email": "noreply@example.com"
+  },
+  "homepage": "https://github.com/njengah/claude-code-brief",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "briefing",
+    "session",
+    "onboarding",
+    "todo",
+    "git"
+  ]
+}

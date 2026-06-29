@@ -1,0 +1,9 @@
+# Local Claude Code settings (per-machine permissions) — do not commit
+.claude/settings.local.json
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
