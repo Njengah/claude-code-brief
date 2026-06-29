@@ -1,0 +1,22 @@
+{
+  "name": "claude-code-brief",
+  "owner": {
+    "name": "Njengah",
+    "email": "joe@njengah.com"
+  },
+  "metadata": {
+    "description": "Smart project briefing for Claude Code. Run /briefme and never re-explain your project again.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "claude-code-brief",
+      "description": "Run /briefme to get a smart briefing of your project at the start of every session.",
+      "source": "./.claude/skills/claude-code-brief",
+      "version": "1.0.0",
+      "author": {
+        "name": "Njengah"
+      }
+    }
+  ]
+}
